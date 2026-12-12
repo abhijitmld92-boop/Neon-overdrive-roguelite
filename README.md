@@ -1,3 +1,5 @@
+<div align="center">
+
 # ⚡ NEON OVERDRIVE: ROGUELITE ⚡
 
 ### *Survive the Surge. Master the Chaos. Break the Grid.*
@@ -6,14 +8,18 @@
 [![License](https://img.shields.io/github/license/abhijitmld92-boop/Neon-overdrive-roguelite?style=for-the-badge&color=00f0ff)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/abhijitmld92-boop/Neon-overdrive-roguelite?style=for-the-badge&color=ffe600)](https://github.com/abhijitmld92-boop/Neon-overdrive-roguelite/stargazers)
 
+<br /><br />
+
+<!-- Gameplay Showcase Image -->
+<a href="#">
+  <img src="./screenshot.png" alt="Neon Overdrive Boss Fight Gameplay" width="340" style="border-radius: 14px; box-shadow: 0 0 25px rgba(255, 0, 127, 0.45);" />
+</a>
+
+<p><sub><i>Facing off against The Dreadnought • Chain Multipliers • Bullet-Hell Grid Distortion</i></sub></p>
+
 <br />
 
-<!-- Replace this image link with your actual gameplay GIF or screenshot -->
-<img src="https://via.placeholder.com/1200x600/0b0b14/00f0ff?text=++INSERT+NEON+GAMEPLAY+BANNER+OR+GIF+HERE++" alt="Neon Overdrive Banner" width="100%" />
-
-<br />
-
-[🎮 **Play Online / Download**](#-quick-start) • [⚡ **Features**](#-features) • [🕹️ **Controls**](#️-controls) • [💬 **Community**](https://github.com/abhijitmld92-boop/Neon-overdrive-roguelite/discussions)
+[🎮 **Play / Download**](#-quick-start) • [⚡ **Features**](#-features) • [🕹️ **Controls**](#️-controls) • [💬 **Community**](https://github.com/abhijitmld92-boop/Neon-overdrive-roguelite/discussions)
 
 </div>
 
@@ -21,37 +27,38 @@
 
 ## 🌌 Overview
 
-**Neon Overdrive Roguelite** is a relentless, high-octane action roguelite blending fluid precision combat with chaotic, unpredictable procedural runs.
+**Neon Overdrive Roguelite** is a relentless, fast-paced bullet-hell roguelite blending responsive precision combat with wild, unpredictable procedural runs.
 
-Traverse a cybernetic abyss illuminated by vivid reactive neon effects, build game-breaking synergy overclocks, and slice through waves of hyper-aggressive enemies in an engine tuned for butter-smooth, zero-lag performance.
+Pilot through dynamic spatial grid fields, chain kills to build massive score multipliers, unlock synergistic modules like **Pulse Waves** and **Orbiting Blades**, and survive screen-clearing boss encounters like **The Dreadnought**—all running at locked, zero-lag framerates.
 
 ---
 
 ## ⚡ Key Features
 
-- **🌀 Unpredictable Roguelite Runs:** No two runs play the same. Dynamic arena shifts, randomized modifier matrices, and chaotic enemy mutations force constant adaptation.
-- **✨ Hypnotic Aesthetic:** High-contrast neon visual palette complete with reactive particle storms, screen-shake dynamics, and an immersive glow pipeline.
-- **⚡ Flawless High-Speed Combat:** Zero input delay, ultra-responsive movement, and frame-perfect collision logic designed for pure mastery.
-- **💥 Deep Build Crafting:** Stack synergistic power-ups, trigger explosive overclocks, and transform your loadout into an unstoppable engine of destruction.
+- **👾 Epic Boss Encounters:** Confront massive multi-phase bosses like *The Dreadnought* with dynamic health scaling and spatial distortion rings.
+- **🌀 Space-Grid Dynamics:** The neon background grid warps and distorts responsively based on gravity, explosions, and shockwaves.
+- **🔥 Synergy & Build Customization:** Collect and upgrade combat modules on the fly (Pulse, Orbiting Blades, Spread Lasers, Shield Boosters).
+- **📈 Multiplier & Chain System:** Stack rapid kills to unleash up to **x5+ multipliers** and break your personal high scores.
+- **📱 Cross-Input Optimization:** Fully optimized for seamless keyboard/mouse action, controllers, and fluid on-screen touch interfaces.
 
 ---
 
 ## 🕹️ Controls
 
-| Action | Primary Key | Secondary / Controller |
-| :--- | :--- | :--- |
-| **Move** | `W` `A` `S` `D` | Left Analog Stick |
-| **Aim / Attack** | `Mouse / Left Click` | Right Analog / Trigger |
-| **Overdrive Dash** | `Spacebar` / `Shift` | South Button (A / Cross) |
-| **Activate Burst** | `Right Click` / `E` | Right Bumper |
-| **Pause / Menu** | `Esc` | Start Button |
+| Action | Keyboard / Mouse | Touch / Mobile | Controller |
+| :--- | :--- | :--- | :--- |
+| **Movement** | `W` `A` `S` `D` / Drag | Virtual Joystick | Left Stick |
+| **Aim & Attack** | Auto / Mouse Direct | Touch Target | Right Stick / Trigger |
+| **Dash** | `Spacebar` / `Shift` | Tap **DASH** button | South Button (A/Cross) |
+| **Overdrive Surge**| `E` | Tap **OVERDRIVE** | Right Trigger / Bumper |
+| **Pause / Menu** | `Esc` / `P` | Tap **[ II ]** button | Start / Menu Button |
 
 ---
 
 ## 🚀 Quick Start
 
-### 1. Download & Play Immediately
-Grab the latest ready-to-play build from the **[Releases Section](https://github.com/abhijitmld92-boop/Neon-overdrive-roguelite/releases)**.
+### 1. Download & Play
+Grab the latest ready-to-play release directly from the **[Releases Section](https://github.com/abhijitmld92-boop/Neon-overdrive-roguelite/releases)**.
 
 ### 2. Run From Source
 ```bash
@@ -63,4 +70,4 @@ cd Neon-overdrive-roguelite
 
 # Launch instructions (adjust based on your setup)
 npm install && npm start
-# or open index.html directly in your browser
+# or open index.html directly in any modern browser
