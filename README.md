@@ -8,13 +8,6 @@
 [![License](https://img.shields.io/github/license/abhijitmld92-boop/Neon-overdrive-roguelite?style=for-the-badge&color=00f0ff)](LICENSE)
 [![Stars](https://img.shields.io/github/stars/abhijitmld92-boop/Neon-overdrive-roguelite?style=for-the-badge&color=ffe600)](https://github.com/abhijitmld92-boop/Neon-overdrive-roguelite/stargazers)
 
-<br /><br />
-
-<!-- Gameplay Showcase Image -->
-<a href="#">
-  <img src="./screenshot.png" alt="Neon Overdrive Boss Fight Gameplay" width="340" style="border-radius: 14px; box-shadow: 0 0 25px rgba(255, 0, 127, 0.45);" />
-</a>
-
 <p><sub><i>Facing off against The Dreadnought • Chain Multipliers • Bullet-Hell Grid Distortion</i></sub></p>
 
 <br />
